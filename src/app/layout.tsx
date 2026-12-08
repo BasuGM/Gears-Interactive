@@ -8,7 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: "GearLab — The Mechanics of Motion", template: "%s · GearLab" },
   description: "Discover the engineering behind every rotation through real-time gear simulations and visual lessons.",
-  icons: { icon: "/gearlab.svg" },
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/gearlab.svg` },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
